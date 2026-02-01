@@ -1,0 +1,20 @@
+.Our-Articles{
+background-image: radial-gradient(circle at center, #360b00bb 20%, black 60%);
+
+}
+.btn-orange{
+  transition: .4s all ease-in-out;
+}
+.btn-orange:hover{
+  border: 1px solid #ee9d07;
+}
+.pagination .active{
+  color: white !important;
+  background-color: #ff7b00 !important;
+  border: 1px solid #ff7b00;
+}
+.active-btn{
+  background: #ff7b00 !important;
+  color: white !important;
+
+}

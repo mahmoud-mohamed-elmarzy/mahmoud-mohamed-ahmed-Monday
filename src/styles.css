@@ -1,0 +1,140 @@
+/* You can add global styles to this file, and also import other style files */
+body {
+  font-family: 'Cairo', sans-serif;
+  color: #fff;
+}
+.w-20px {
+  width: 20px;
+}
+.h-20px {
+  height: 20px;
+}
+.w-40 {
+  width: 40px;
+}
+.w-60 {
+  width: 60px;
+}
+.h-40 {
+  height: 40px;
+}
+.h-60 {
+  height: 60px;
+}
+.font-60px {
+  font-size: 60px;
+}
+.text-orange {
+  color: #e65c00;
+}
+.bg-orange {
+  background-color: #e65c00;
+}
+.bg-orange-opacity {
+  background-color: #e65c0041;
+}
+.border-orange {
+  border: 1px solid #e65c00;
+}
+.email-bg {
+  background-color: #0a0a0a;
+  outline: none;
+}
+.email-bg:focus {
+  box-shadow: 0 0 0;
+  border: 1px solid #e65c00 !important;
+}
+.title-img {
+  top: 20px;
+  right: 20px;
+}
+.Latest-card {
+  border: 1px solid #222;
+  cursor: pointer;
+  overflow: hidden;
+}
+.img-Latest,
+.h2-Latest,
+.Latest-card,
+.icon-Latest,
+.btn-newsletter {
+  transition: 0.4s all ease-in-out;
+}
+.Latest-card:hover {
+  transform: translateY(-10px);
+}
+.Latest-card:hover .img-Latest {
+  transform: scale(1.1);
+}
+.Latest-card:hover .h2-Latest {
+  color: #e65c00 !important;
+}
+.Latest-card:hover .icon-Latest {
+  background-color: #e65c00 !important;
+  color: white !important;
+}
+.icon-carder-blogs {
+  cursor: pointer;
+}
+.fontes {
+  font-size: 80px;
+}
+.hshtag {
+  cursor: pointer;
+  display: inline-block;
+  background: #222;
+  color: #979797;
+  border-radius: 20px;
+  margin-inline: 20px;
+  padding: 10px 20px;
+  margin-block: 20px;
+  transition: 0.4s all ease-in-out;
+}
+.hshtag:hover {
+  background-color: #e65c0031 !important;
+  color: white !important ;
+}
+.card-imges {
+  transition: 0.3s all ease-in-out;
+  cursor: pointer;
+}
+
+.card-imges:hover b {
+  color: #e65c00 !important;
+}
+.card-img-top,
+.card {
+  transition: 0.3s all ease-in-out;
+}
+.card-imges:hover .card-img-top {
+  transform: scale(1.1);
+}
+.card {
+  overflow: hidden;
+}
+.card:hover {
+  border: 1px solid #e65c00 !important;
+}
+.stats-box {
+  background-color: #222;
+  padding: 15px 25px;
+  border-radius: 10px;
+  color: #aaa;
+  border: 1px solid gray;
+}
+.stats-box .icon {
+  color: #e65c00;
+}
+
+::view-transition-old(*),
+::view-transition-new(*) {
+  animation: 0.5s myanmation linear 1;
+}
+@keyframes myanmation {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}

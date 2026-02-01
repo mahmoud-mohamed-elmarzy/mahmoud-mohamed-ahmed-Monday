@@ -1,0 +1,74 @@
+.title-header-about {
+  position: relative;
+  display: inline-block;
+}
+.title-header-about::after,
+.title-header-about::before {
+  content: '';
+  position: absolute;
+  background-color: orange;
+  height: 100%;
+  width: 5px;
+  border-radius: 50px;
+}
+.title-header-about::after {
+  top: 0;
+  right: -10px;
+}
+.title-header-about::before {
+  top: 0;
+  left: -10px;
+}
+.body-cardes{
+  background-color: #111111;
+}
+.card-body{
+  background-color: #161616;
+  transition: .3s all linear ease-in-out;
+}
+.card-body:hover{
+  background: #ff730034;
+  border: 1px solid #ff8800d2 !important;
+}
+.card-body b{
+  transition: .3s all ease-in-out;
+}
+.card-body:hover b{
+  color: white !important;
+}
+.bg-black-body{
+  background: #0A0A0A;
+}
+.card-we{
+  background: #161616;
+  transition: .3s all ease-in-out;
+}
+.card-we img{
+  transition: .3s all ease-in-out;
+}
+.card-we:hover{
+  border: 1px solid #ff7b0079 !important;
+}
+.card-we:hover img{
+  border: 4px solid #ff880071 !important;
+}
+.postions-img{
+  bottom: 10px;
+  right: 35%;
+}
+.list-about li span{
+  transition: .4s all ease-in-out;
+  cursor: pointer;
+}
+.list-about li:nth-child(1) span:hover{
+background-color: #ff8800 !important;
+}
+.list-about li:nth-child(2) span:hover{
+  background: #797878 !important;
+}
+.list-about li:nth-child(3) span:hover{
+  background: #3636ffda !important;
+}
+.about-footer{
+  background-image:linear-gradient(to top right  ,#d16500,#ff8800) ;
+}

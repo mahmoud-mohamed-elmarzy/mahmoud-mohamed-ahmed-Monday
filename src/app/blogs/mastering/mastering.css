@@ -1,0 +1,20 @@
+.font-h1{
+  font-size: 50px;
+}
+.card-img{
+  width: 14%;
+  padding: 20px 10px;
+}
+.link-card-bolg{
+  line-height: 3;
+  transition: .5s all ease-in-out;
+ padding: 10px;
+border-radius: 20px;
+}
+.link-card-bolg:hover{
+  background-color: rgb(255, 115, 0);
+ color: white !important;
+}
+#list-example{
+  top: 90px;
+}

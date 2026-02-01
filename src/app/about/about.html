@@ -1,0 +1,134 @@
+<div class="pt-5"></div>
+<section class="bg-black py-5">
+  <div class="container text-center lh-lg">
+    <span class="bg-orange-opacity text-orange rounded-pill px-3 py-2">من نحن</span>
+    <h1 class="fontes"><span class="text-white text-center my-2">مهمتنا هي</span> <span
+        class="text-orange d-inline-block mx-1">الإعلام والإلهام</span>
+    </h1>
+    <p class="text-secondary text-center w-50 mx-auto my-3">مدونة متخصصة في فن التصوير الفوتوغرافي، نشارك معكم أسرار
+      المحترفين ونصائح عملية لتطوير
+      مهاراتكم. نحن شغوفون بمشاركة
+      المعرفة ومساعدة المصورين على تنمية مهاراتهم من خلال محتوى عالي الجودة.</p>
+    <div class="row justify-content-center g-3 py-5">
+      <div class="col-md-2 m-4">
+        <div class="stats-box text-center rounded-4">
+          <span class="icon d-block m-0 p-0"><i class="fa-solid fa-users fs-2"></i></span>
+          <b class="d-block m-0 p-0 text-warning fs-4">10ألف+</b>
+          <p class="m-0 p-0"> قارئ</p>
+        </div>
+      </div>
+      <div class="col-md-2 m-4">
+        <div class="stats-box text-center rounded-4">
+          <span class="icon d-block m-0 p-0"><i class="fa-solid fa-book fs-2"></i></span>
+          <b class="d-block m-0 p-0 text-warning fs-4">50+</b>
+          <p class="m-0 p-0"> مقالة</p>
+        </div>
+      </div>
+
+
+      <div class="col-md-2 m-4">
+        <div class="stats-box text-center rounded-4">
+          <span class="icon d-block m-0 p-0 "><i class="fa-solid fa-pen-nib fs-2"></i></span>
+          <b class="d-block text-warning fs-4">+50</b>
+          <p class="m-0 p-0"> كاتب</p>
+        </div>
+      </div>
+      <div class="col-md-2 m-4">
+        <div class="stats-box text-center rounded-4">
+          <span class="icon d-block m-0 p-0"><i class="fa-solid fa-folder fs-2"></i></span>
+          <b class="d-block m-0 p-0 text-warning fs-4">+15</b>
+          <p class="m-0 p-0"> تصنيفات</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="body-cardes border-top border-bottom border-secondary border-opacity-25">
+  <div class="container">
+    <div class="title text-center py-4">
+      <h2 class="title-header-about ">قيمنا</h2>
+      <p>المبادئ التي توجه كل ما نقوم بإنشائه</p>
+    </div>
+    <div class="row py-5 lh-lg">
+      <div class="col-md-3">
+        <div class="rounded-4 p-2 card-body border-secondary border-opacity-25  text-center ">
+          <span class="d-block text-orange text-center fs-2"><i class="fa-regular fa-circle-stop"></i></span>
+          <b class="my-2">الجودة أولاً</b>
+          <p class="text-secondary">محتوى مدروس ومكتوب بخبرة</p>
+        </div>
+      </div>
+      <div class="col-md-3 ">
+        <div class="rounded-4 p-2 border-white border-opacity-50 text-center card-body ">
+          <span class="d-block text-orange text-center fs-2"><i class="fa-solid fa-bolt"></i></span>
+          <b class="my-2"> تركيز عملي</b>
+          <p class="text-secondary"> أمثلة واقعية يمكنك تطبيقها اليوم</p>
+        </div>
+      </div>
+      <div class="col-md-3 ">
+        <div class="rounded-4 p-2 border-white border-opacity-50 text-center card-body">
+          <span class="d-block text-orange text-center fs-2"><i class="fa-solid fa-handshake"></i></span>
+          <b class="my-2"> المجتمع</b>
+          <p class="text-secondary"> تعلم مع آلاف المصورين</p>
+        </div>
+      </div>
+      <div class="col-md-3 ">
+        <div class="rounded-4 p-2 border-white border-opacity-50 text-center card-body">
+          <span class="d-block text-orange text-center fs-2"><i class="fa-solid fa-arrows-rotate"></i></span>
+          <b class="my-2"> دائماً محدث</b>
+          <p class="text-secondary"> أحدث الاتجاهات وأفضل الممارسات</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="bg-black-body py-5">
+  <div class="container">
+    <div class="text-center ">
+      <span class="text-orange bg-orange-opacity px-2 py-1 my-3 rounded-pill d-inline-block m-auto">فريقنا</span>
+      <h2 class="mb-2 fs-1">تعرف على كتابنا</h2>
+      <p class="text-secondary">فريقنا من المصورين والكتاب ذوي الخبرة شغوفون بمشاركة معرفتهم مع المجتمع.</p>
+    </div>
+    <div class="row g-5">
+
+      @for(list of listPosts;track $index) {
+      <div class="col-md-4">
+        <div class="card-we rounded-3 border border-secondary border-opacity-25 p-3">
+          <div class="text-center my-3">
+            <div class="position-relative ">
+              <img [src]="list.author.avatar"
+                class="rounded-circle w-25  text-center border border-secondary border-opacity-50 border-4"
+                [alt]="list.image">
+              <span
+                class="position-absolute postions-img translate-middle-x  bg-orange rounded-circle w-20px h-20px border border-secondary border-opacity-25  d-inline-flex justify-content-center align-items-center "><i
+                  class="fa-solid fa-check"></i></span>
+            </div>
+            <b class="d-block">{{list.author.name}}</b>
+            <p class="text-orange">{{list.author.role}}</p>
+          </div>
+          <ul class="d-flex justify-content-center align-items-center list-about my-3">
+            <li class="list-group"><span class="bg-white bg-opacity-25 rounded-3 p-2 mx-2 "><i
+                  class="fa-brands fa-linkedin"></i></span></li>
+            <li class="list-group"><span class="bg-white bg-opacity-25 rounded-3 p-2 mx-2 "><i
+                  class="fa-brands fa-github"></i></span></li>
+            <li class="list-group"><span class="bg-white bg-opacity-25 rounded-3 p-2 mx-2 "><i
+                  class="fa-brands fa-x-twitter"></i></span></li>
+          </ul>
+        </div>
+      </div>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="about-footer py-5">
+  <div class="container text-center">
+    <h2 class="py-4">لديك أسئلة؟ دعنا نتحدث!</h2>
+    <p class="text-white w-50 mx-auto my-4">نحب أن نسمع منك. سواء كان لديك سؤال حول محتوانا، أو تريد المساهمة، أو تريد فقط إلقاء التحية، لا تتردد في التواصل.
+    </p>
+    <div class="py-4">
+      <a class="btn bg-black text-center d-inline-block mx-3 rounded-3 px-3 py-2 text-white">تواصل معنا<i class="fa-regular fa-envelope"></i></a>
+      <a class="btn btn-outline-light d-inline-block mx-3 rounded-3 px-3 py-2" routerLink="/blogs">تصفح المقالات</a>
+    </div>
+  </div>
+</section>
